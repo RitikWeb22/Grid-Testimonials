@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#container {
+  /* width: 100%;
+  height: 100%; */
+  padding: 5rem;
+  background-color: hsl(0, 0%, 81%);
+}
+#main {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 1rem;
+}
+.profile {
+  width: 100%;
+  /* background-color: aquamarine; */
+  display: flex;
+  padding: 1rem;
+  align-items: center;
+  gap: 1rem;
+  color: #fff;
+}
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.verify-badge {
+  color: hsl(214, 17%, 92%);
+}
+.kots {
+  position: absolute;
+  top: 0;
+  right: 15%;
+}
+.content {
+  position: relative;
+  z-index: 10;
+  padding: 1rem;
+}
+.content .bold {
+  font-size: 1.2rem;
+  font-weight: 900;
+  margin-top: -1rem;
+  color: #fff;
+}
+.content p {
+  font-size: 13px;
+  margin-top: 1rem;
+  color: #fff;
+}
+.items {
+  background: skyblue;
+  border-radius: 10px;
+}
+.box1 {
+  grid-column: 1/3;
+  background: hsl(263, 55%, 52%);
+  color: hsl(0, 0%, 100%);
+  position: relative;
+}
+.box2 {
+  background-color: hsl(217, 19%, 35%);
+}
+.box3 {
+  grid-column: 4;
+  grid-row: 1/3;
+  background-color: #fff;
+}
+.box3 .profile {
+  color: #000;
+}
+.box3 .profile .verify-badge {
+  color: #000;
+}
+.box3 .bold {
+  color: #000;
+}
+.box3 .content {
+  color: #000;
+}
+.box3 .content p {
+  color: #000;
+}
+.box4 {
+  background-color: #fff;
+}
+.box4 .profile {
+  color: #000;
+}
+.box4 .profile .verify-badge {
+  color: #000;
+}
+.box4 .bold {
+  color: #000;
+}
+.box4 .content {
+  color: #000;
+}
+.box4 .content p {
+  color: hsl(224, 10%, 45%);
+}
+
+.box5 {
+  grid-column: 2/4;
+  background-color: hsl(0, 0%, 7%);
+}
+
+@media (max-width: 750px) {
+  #main {
+    grid-template-rows: repeat(6, auto);
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .box1 {
+    grid-column: 1 / 5;
+    grid-row: 1;
+  }
+  .box2 {
+    grid-column: 1 / 5;
+    grid-row: 2;
+  }
+  .box3 {
+    grid-column: 1 / 5;
+    grid-row: 3;
+  }
+  .box4 {
+    grid-column: 1 / 5;
+    grid-row: 4;
+  }
+  .box5 {
+    grid-column: 1 / 5;
+    grid-row: 5;
+  }
+}
